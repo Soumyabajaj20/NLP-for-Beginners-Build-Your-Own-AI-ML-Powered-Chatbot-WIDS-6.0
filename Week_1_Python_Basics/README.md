@@ -109,7 +109,7 @@ If you want extra practice beyond the notebook, any of these are good:
 
 1. Read the error message. The last line usually tells you what went wrong. The cheat sheet has a table of common errors and what they mean.
 2. Search for the error online, or ask an AI tool to explain it. Ask it to explain, not to fix your assignment for you.
-3. If you're still stuck after half an hour, ask in the WhatsApp group.
+3. If you're still stuck after half an hour, ask in the WhatsApp group or directly to me.
 
 ---
 
