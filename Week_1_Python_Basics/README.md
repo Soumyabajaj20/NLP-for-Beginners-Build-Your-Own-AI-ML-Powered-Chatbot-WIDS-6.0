@@ -113,4 +113,4 @@ If you want extra practice beyond the notebook, any of these are good:
 
 ---
 
-[Home](../README.md) | [Roadmap](../ROADMAP.md) | [Start with Topic 1](01-Setup-and-Big-Picture/README.md)
+[Home](../README.md) | [Roadmap](../ROADMAP.md) | [Start with Topic 1](01-Setup-and-Big-Picture/README.md) | [Next: Week 2](../Week_2_Text_as_Data/README.md)
