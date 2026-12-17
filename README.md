@@ -12,13 +12,13 @@ You don't need any prior coding or ML experience. A laptop, a Google account and
 | Week | Topic | What you'll build |
 |------|-------|-------------------|
 | [Week 1](Week_1_Python_Basics/README.md) | Python from zero | A small text-processing toolkit and a simple sentiment analyser |
-| Week 2 | Text as data and classical machine learning | A spam detector and a movie-review classifier |
+| [Week 2](Week_2_Text_as_Data/README.md) | Text as data and classical machine learning | A spam detector and a movie-review classifier |
 | Midterm | | Your own text classifier on a dataset you pick |
 | Week 3 | Word embeddings and the idea behind Transformers | A semantic search engine |
 | Week 4 | Hugging Face and LLM APIs | A chatbot that remembers the conversation |
 | Week 5 | Retrieval-Augmented Generation (RAG) | Final project: a chatbot that answers from your own documents |
 
-The detailed plan for every week is in the [Roadmap](ROADMAP.md). Weeks 2 to 5 will be added as we go.
+The detailed plan for every week is in the [Roadmap](ROADMAP.md). Weeks 3 to 5 will be added as we go.
 
 ---
 
@@ -64,7 +64,16 @@ NLP-for-Beginners-Build-Your-Own-AI-ML-Powered-Chatbot-WIDS-6.0/
 │   ├── Python_Cheatsheet.md            quick reference
 │   ├── Week1_Learn.ipynb               practice notebook
 │   └── Week1_Assignment.ipynb          weekly assignment
-├── Week_2_Text_as_Data/                (coming soon)
+├── Week_2_Text_as_Data/
+│   ├── README.md                       overview and day-by-day plan
+│   ├── 01-What-is-Machine-Learning/
+│   ├── 02-Text-Preprocessing/
+│   ├── 03-Bag-of-Words-and-TF-IDF/
+│   ├── 04-Classifiers/
+│   ├── 05-Evaluating-a-Model/
+│   ├── ML_Cheatsheet.md                quick reference
+│   ├── Week2_Learn.ipynb               practice notebook
+│   └── Week2_Assignment.ipynb          weekly assignment
 ├── Midterm/                            (coming soon)
 ├── Week_3_Embeddings/                  (coming soon)
 ├── Week_4_HuggingFace_LLMs/            (coming soon)

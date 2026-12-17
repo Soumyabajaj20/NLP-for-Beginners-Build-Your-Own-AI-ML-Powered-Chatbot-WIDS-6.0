@@ -43,9 +43,9 @@ In Week 1 we wrote the rules ourselves. This week we let the computer learn them
 | 4 | Classifiers | Naive Bayes and Logistic Regression with scikit-learn |
 | 5 | Evaluating a model | Accuracy, precision, recall, F1, confusion matrix, and why accuracy can be misleading |
 
-**Planned resources:** StatQuest videos on Bag-of-Words, TF-IDF and the confusion matrix; scikit-learn's "Working with Text Data" tutorial; Kaggle Learn's Intro to Machine Learning.
+**Resources:** StatQuest videos on machine learning basics, Bag-of-Words, TF-IDF, Naive Bayes, Logistic Regression and the confusion matrix; scikit-learn's "Working with Text Data" tutorial; the NLTK book; Google's Machine Learning Crash Course on precision and recall. All linked in the [Week 2 folder](Week_2_Text_as_Data/README.md).
 
-**Assignment:** a spam detector trained on real SMS messages, going from raw text to a TF-IDF and Naive Bayes model, evaluated with a confusion matrix.
+**Assignment:** a spam detector trained on real SMS messages, going from raw text to TF-IDF features and Naive Bayes and Logistic Regression models, evaluated with a confusion matrix, precision, recall and F1.
 
 ---
 
