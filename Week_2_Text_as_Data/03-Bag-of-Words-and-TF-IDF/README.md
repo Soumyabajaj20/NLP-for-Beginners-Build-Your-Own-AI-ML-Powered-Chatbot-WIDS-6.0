@@ -63,7 +63,7 @@ Once every message is a row of numbers, any machine learning model can learn fro
 - [TF-IDF, Clearly Explained, by StatQuest](https://www.youtube.com/watch?v=OymqCnh-uqc)
 
 **Reading:**
-- [scikit-learn: Working with Text Data](https://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html). The official tutorial. The sections on extracting features and TF-IDF match this topic.
+- [scikit-learn: Working with Text Data](https://scikit-learn.org/1.4/tutorial/text_analytics/working_with_text_data.html). The official tutorial. The sections on extracting features and TF-IDF match this topic.
 - [scikit-learn user guide: Text feature extraction](https://scikit-learn.org/stable/modules/feature_extraction.html#text-feature-extraction). A more detailed reference on `CountVectorizer` and `TfidfVectorizer`, including n-grams.
 
 **In the Learn notebook:** Sections 4 and 5.
