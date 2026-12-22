@@ -111,7 +111,7 @@ Next comes the **midterm**, where you'll build a text classifier like this one o
 ## More practice
 
 - [Kaggle Learn: Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning): short interactive lessons on the basic ML workflow
-- [scikit-learn: Working with Text Data](https://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html): the official tutorial on text classification, close to what we do this week
+- [scikit-learn: Working with Text Data](https://scikit-learn.org/1.4/tutorial/text_analytics/working_with_text_data.html): the official tutorial on text classification, close to what we do this week
 - [regex101](https://regex101.com/): type a regex and some text and see what matches, with an explanation of each part
 
 ## If you get stuck
