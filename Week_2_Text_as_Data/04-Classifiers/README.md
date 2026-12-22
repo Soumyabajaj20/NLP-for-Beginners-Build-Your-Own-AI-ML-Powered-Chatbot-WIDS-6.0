@@ -50,7 +50,7 @@ In Week 1 your sentiment analyser used about 30 words you chose by hand. The Log
 
 **Reading:**
 - [scikit-learn user guide: Naive Bayes](https://scikit-learn.org/stable/modules/naive_bayes.html). The section on Multinomial Naive Bayes mentions text classification directly.
-- The "Training a classifier" section of [scikit-learn: Working with Text Data](https://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html).
+- The "Training a classifier" section of [scikit-learn: Working with Text Data](https://scikit-learn.org/1.4/tutorial/text_analytics/working_with_text_data.html).
 
 **In the Learn notebook:** Sections 6, 7 and 8.
 
