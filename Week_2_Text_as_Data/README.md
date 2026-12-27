@@ -104,7 +104,7 @@ You should be able to answer "yes" to these. If one of them feels shaky, go back
 - Can you train a Naive Bayes or Logistic Regression model in scikit-learn and get predictions from it?
 - Can you read a confusion matrix and explain precision and recall in your own words?
 
-Next comes the **midterm**, where you'll build a text classifier like this one on a dataset you choose yourself. The details will be in the `Midterm` folder.
+Next comes the **midterm**, where you'll build a text classifier like this one on a dataset you choose yourself. The details are in the [Midterm folder](../Midterm/README.md).
 
 ---
 
@@ -122,4 +122,4 @@ Next comes the **midterm**, where you'll build a text classifier like this one o
 
 ---
 
-[Home](../README.md) | [Roadmap](../ROADMAP.md) | [Start with Topic 1](01-What-is-Machine-Learning/README.md)
+[Home](../README.md) | [Roadmap](../ROADMAP.md) | [Start with Topic 1](01-What-is-Machine-Learning/README.md) | [Next: Midterm](../Midterm/README.md)
