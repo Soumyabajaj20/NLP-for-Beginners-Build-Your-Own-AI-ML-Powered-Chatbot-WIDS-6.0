@@ -13,7 +13,7 @@ You don't need any prior coding or ML experience. A laptop, a Google account and
 |------|-------|-------------------|
 | [Week 1](Week_1_Python_Basics/README.md) | Python from zero | A small text-processing toolkit and a simple sentiment analyser |
 | [Week 2](Week_2_Text_as_Data/README.md) | Text as data and classical machine learning | A spam detector and a movie-review classifier |
-| Midterm | | Your own text classifier on a dataset you pick |
+| [Midterm](Midterm/README.md) | Everything from Weeks 1 and 2 | Your own text classifier on a dataset you pick |
 | Week 3 | Word embeddings and the idea behind Transformers | A semantic search engine |
 | Week 4 | Hugging Face and LLM APIs | A chatbot that remembers the conversation |
 | Week 5 | Retrieval-Augmented Generation (RAG) | Final project: a chatbot that answers from your own documents |
@@ -74,7 +74,9 @@ NLP-for-Beginners-Build-Your-Own-AI-ML-Powered-Chatbot-WIDS-6.0/
 │   ├── ML_Cheatsheet.md                quick reference
 │   ├── Week2_Learn.ipynb               practice notebook
 │   └── Week2_Assignment.ipynb          weekly assignment
-├── Midterm/                            (coming soon)
+├── Midterm/
+│   ├── README.md                       what to do and what to submit
+│   └── midterm.ipynb                   project notebook
 ├── Week_3_Embeddings/                  (coming soon)
 ├── Week_4_HuggingFace_LLMs/            (coming soon)
 ├── Week_5_Final_Project/               (coming soon)

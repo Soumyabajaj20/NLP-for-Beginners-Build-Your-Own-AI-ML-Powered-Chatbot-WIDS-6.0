@@ -51,13 +51,13 @@ In Week 1 we wrote the rules ourselves. This week we let the computer learn them
 
 ## Midterm: Your Own Text Classifier (end of Week 2)
 
-You pick a text dataset (fake news, emotions, tweet sentiment, news categories, Hinglish comments, anything you find interesting) and build a classifier for it from start to finish.
+You pick a text dataset (airline tweets, clothing reviews, or one you find yourself) and build a classifier for it from start to finish. The notebook gives you goals and hints, but the decisions are yours.
 
 You'll submit:
-- `midterm.ipynb`, covering cleaning, features, at least two models, evaluation and a few observations
+- `midterm.ipynb`, covering exploration, cleaning, your own rules, features, two models, evaluation, mistakes and your explanations
 - a short `README.md` in your midterm folder describing the dataset, your approach and your results
 
-The exact file names and the marking scheme will be in `Midterm/README.md`.
+The full instructions are in the [Midterm folder](Midterm/README.md).
 
 ---
 
